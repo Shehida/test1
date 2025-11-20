@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Lajmet</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #eef1f5;
+        }
+
+        header {
+            background: linear-gradient(to right, #1e1e1e, #333);
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #ffb100;
+        }
+
+        .breaking-container {
+            overflow: hidden;
+            background: #b30000;
+            padding: 10px 0;
+        }
+
+        .breaking {
+            display: inline-block;
+            white-space: nowrap;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            animation: move 12s linear infinite, flash 1s infinite alternate, glow 1.5s infinite alternate;
+        }
+
+
+        @keyframes move {
+            from { transform: translateX(100%); }
+            to { transform: translateX(-100%); }
+        }
+
+        
+        @keyframes flash {
+            from { opacity: 1; }
+            to { opacity: 0.4; }
+        }
+
+        
+        @keyframes glow {
+            from { text-shadow: 0 0 10px yellow; }
+            to { text-shadow: 0 0 25px orange; }
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 30px;
+            color: #222;
+        }
+
+       
+        .news-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 30px auto;
+            flex-wrap: nowrap;
+        }
+
+        .news {
+            width: 260px;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .news:hover {
+            transform: scale(1.07);
+        }
+
+        .news img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .news span {
+            color: gray;
+            font-size: 14px;
+        }
+
+        footer {
+            background: #1e1e1e;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Lajmet</h1>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="product.html">Product</a>
+        <a href="#">About Us</a>
+    </nav>
+</header>
+
+
+<div class="breaking-container">
+    <div class="breaking">
+        🔥 BREAKING NEWS: Lajmet më të fundit nga MyWeb! 🔥 Lajme të reja çdo ditë! 🔥
+    </div>
+</div>
+
+<h2>Lajmet e Fundit</h2>
+
+<div class="news-container">
+
+    <div class="news">
+        <img src="news.jpg">
+        <h3>Lajmi 1</h3>
+        <p>Përshkrimi i lajmit të parë.</p>
+        <span>19/11/2025</span>
+    </div>
+
+    <div class="news">
+        <img src="images.png">
+        <h3>Lajmi 2</h3>
+        <p>Përshkrimi i lajmit të dytë.</p>
+        <span>19/11/2025</span>
+    </div>
+
+    <div class="news">
+        <img src="news1.avif">
+        <h3>Lajmi 3</h3>
+        <p>Përshkrimi i lajmit të tretë.</p>
+        <span>19/11/2025</span>
+    </div>
+
+    <div class="news">
+        <img src="news2.jpg">
+        <h3>Lajmi 4</h3>
+        <p>Përshkrimi i lajmit të katërt.</p>
+        <span>19/11/2025</span>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 MyWeb - All rights reserved.
+</footer>
+
+</body>
+</html>
